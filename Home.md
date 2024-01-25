@@ -6,5 +6,5 @@ Here is the GDD for this game,
 
 Hope you enjoy it,
 
-Ryan
+Ryan (hey Dennis, the gdd is still in progress me and devin are adding more things shortly)
 [GDD (1).pdf](https://github.com/RyanD-Developer/FinalUnityProject/files/14055927/GDD.1.pdf)
